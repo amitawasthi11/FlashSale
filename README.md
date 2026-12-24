@@ -120,8 +120,8 @@ While FlashSale guarantees transactional consistency and zero overselling on a s
 **Prerequisites:** Node.js 20+, PostgreSQL 15+, Razorpay test keys.
 
 ```bash
-git clone https://github.com/<your-username>/flashsale.git
-cd flashsale
+git clone https://github.com/amitawasthi11/FlashSale.git
+cd FlashSale
 
 # Backend
 cd backend
@@ -157,4 +157,4 @@ To receive webhooks locally, expose port 5000 with a tunnel (for example ngrok) 
 
 ## Author
 
-**Amit Awasthi**: `<LinkedIn>` · `<GitHub>` · `<email>`
+**Amit Awasthi**: `<https://www.linkedin.com/in/amit-awasthi-75655a255/>` · `<awasthiamit412@gmail.com>`
